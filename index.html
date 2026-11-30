@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#25203d">
+  <meta name="description" content="一份给你的生日礼物。">
+  <title>给你的 26 岁</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="assets/desk.webp">
+  <script src="story.js" defer></script>
+</head>
+<body>
+  <main class="book" id="book" data-scene="cover">
+    <header class="masthead" aria-label="故事导航">
+      <button type="button" class="previous" id="previous" hidden>上一幕</button>
+      <button type="button" class="music-toggle" id="music-toggle" hidden>播放生日歌</button>
+      <span id="progress" class="progress" aria-label="第 1 幕，共 8 幕">✦ &nbsp; 1 / 8</span>
+    </header>
+    <article class="sheet" id="sheet" aria-labelledby="title">
+      <div id="scene" class="scene"></div>
+      <div id="action" class="action"><button class="primary" type="button" data-next>拆开礼物</button></div>
+    </article>
+    <footer class="signoff" aria-hidden="true"><span></span>菲纳里寄出<span></span></footer>
+  </main>
+  <audio id="birthday-song" src="assets/birthday-music-box.mp3" preload="none" loop></audio>
+  <dialog id="lightbox" aria-label="查看照片">
+    <form method="dialog"><button type="submit" aria-label="关闭照片">关闭</button></form>
+    <img id="full-photo" alt="">
+  </dialog>
+</body>
+</html>
